@@ -9,3 +9,137 @@
 a {
     text-decoration: none;
 }
+
+body {
+    background: #02060e;
+}
+
+.box {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.notifications {
+    width: 60px;
+    height: 60px;
+    background: #fff;
+    border-radius: 30px;
+    text-align: center;
+    box-shadow: 0 2px 15px rgba(76, 149, 231, 0.5);
+}
+
+.notifications:hover {
+    width: 300px;
+    height: 60px;
+
+    padding: 0 15px;
+    text-align: left;
+
+    background: #407498;
+
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+.notifications .fas {
+    color: #cecece;
+    font-size: 30px;
+    line-height: 60px;
+}
+
+.notifications:hover .fas {
+    color: #fff;
+}
+
+.notifications .num {
+    position: absolute;
+    top: 0;
+    right: 0;
+
+    width: 25px;
+    height: 25px;
+
+    border-radius: 50%;
+
+    background: #407498;
+    color: #fff;
+
+    text-align: center;
+    line-height: 25px;
+}
+
+.notifications:hover .num {
+    position: relative;
+    top: -4px;
+    background: transparent;
+    color: #fff;
+    font-size: 24px;
+}
+
+.notifications:hover .num::after {
+    content: " notifications";
+}
+
+ul {
+    position: absolute;
+    top: 60px;
+    left: 0;
+
+    width: 100%;
+    padding: 20px;
+    background: #fff;
+
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5);
+
+    border-bottom-left-radius: 30px;
+    border-bottom-right-radius: 30px;
+
+    display: none;
+}
+
+.notifications:hover ul {
+    display: block;
+}
+
+ul li {
+    display: flex;
+    align-items: center;
+    padding: 8px 0;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.25);
+}
+
+ul li:last-child {
+    border-bottom: none;
+}
+
+ul li .icon {
+    width: 24px;
+    height: 24px;
+    line-height: 24px;
+    margin-right: 15px;
+    background: #ccc;
+    border-radius: 50%;
+    text-align: center;
+}
+
+ul li .icon .fas {
+    color: #fff;
+    font-size: 16px;
+    line-height: 24px;
+}
+
+ul li .text {
+    position: relative;
+    cursor: pointer;
+}
+
+ul li:hover .icon {
+    margin-right: 20px;
+}
+
+ul li:hover .text {
+    font-weight: bold;
+    color: #ff2c74;
+}
